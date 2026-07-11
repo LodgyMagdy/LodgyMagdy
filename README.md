@@ -1,6 +1,7 @@
 # Hi, I'm Lodgy Magdy 👋
 
 Software Engineer passionate about backend development, modern web applications, distributed systems, microservices, and AI-powered solutions. I enjoy building scalable, reliable, and maintainable software.
+
 ---
 
 ## 👨‍💻 About Me
@@ -72,6 +73,7 @@ Software Engineer passionate about backend development, modern web applications,
 * Microservices
 * Artificial Intelligence
 * Cloud Computing
+  
 ---
   
 ## 📫 Connect With Me
@@ -81,5 +83,4 @@ Software Engineer passionate about backend development, modern web applications,
 
 ---
 
-*"Code is more than solving problems—it's about designing systems that are scalable, reliable, and maintainable."*
 
