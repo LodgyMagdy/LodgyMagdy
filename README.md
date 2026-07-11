@@ -81,6 +81,5 @@ Software Engineer passionate about backend development, modern web applications,
 * LinkedIn: https://www.linkedin.com/in/lodgy-magdy-27900431a?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 * Email: lodgymagdy1@gmail.com
 
----
 
 
